@@ -7,10 +7,10 @@
   "use strict";
 
   const PT = {
-    "doc.title": "Lucas A. Cividanes Gomes · Ciência Política",
-    "doc.desc": "Lucas A. Cividanes Gomes: doutorando em Ciência Política na Universidade de São Paulo. Pesquisa sobre legislativos locais, eleições e política distributiva no Brasil; publicações, dados e participações na mídia.",
+    "doc.title": "Lucas Cividanes · Ciência Política",
+    "doc.desc": "Lucas Cividanes: doutorando em Ciência Política na Universidade de São Paulo. Pesquisa sobre legislativos locais, eleições e política distributiva no Brasil; publicações, dados e participações na mídia.",
     "skip": "Pular para o conteúdo",
-    "photo.alt": "Retrato de Lucas A. Cividanes Gomes",
+    "photo.alt": "Retrato de Lucas Cividanes",
     "role.1": "Doutorando em Ciência Política, Universidade de São Paulo",
     "role.2": "Cofundador e Diretor de Pesquisa, Akauã",
     "link.lattes": "Currículo Lattes",
@@ -61,7 +61,11 @@
     "pub.forum19": "Forum International 2019, <em>Urgences Démographiques &amp; Urgences Écologiques: Quels Urbanismes de Transition?</em>, Palais du Luxembourg, Paris, outubro de 2019.",
     "pub.mres": "Dissertação de mestrado, Sciences Po, Paris. Orientador: Prof. Olivier Rozenberg.",
 
-    "media.intro": "Comentarista político do <em>Print da Política</em>, programa semanal do SBT News sobre como a política repercute nas redes sociais e nos grupos de WhatsApp e Telegram, durante a temporada eleitoral de 2026.",
+    "media.intro": "Durante a temporada eleitoral de 2026, fui comentarista político em telejornais do SBT News e do UOL News.",
+    "media.print": "Programa semanal sobre como a política repercute nas redes sociais e nos grupos de WhatsApp e Telegram.",
+    "media.other": "Outros programas",
+    "ep.radar": "Telejornal diário · 15 de outubro de 2026",
+    "ep.uol": "11 de setembro de 2026",
     "ep.1": "5 de outubro de 2026",
     "ep.2": "14 de setembro de 2026",
     "ep.3": "24 de agosto de 2026",
