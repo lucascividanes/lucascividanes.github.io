@@ -56,6 +56,7 @@
     "pub.lapol25": "Pôster, Latin American Political Methods Meeting (LAPolMeth), Universidad Adolfo Ibáñez, Viña del Mar, Chile, novembro de 2025.",
     "pub.lapol23": "Pôster, Latin American Political Methods Meeting (LAPolMeth), Recife, outubro de 2023.",
     "pub.prize": "Prix du jury",
+    "pub.poster": "Pôster (PDF)",
     "pub.forum19": "Forum International 2019, <em>Urgences Démographiques &amp; Urgences Écologiques: Quels Urbanismes de Transition?</em>, Palais du Luxembourg, Paris, outubro de 2019.",
     "pub.mres": "Dissertação de mestrado, Sciences Po, Paris. Orientador: Prof. Olivier Rozenberg.",
 
