@@ -13,6 +13,7 @@
     "photo.alt": "Retrato de Lucas A. Cividanes Gomes",
     "role.1": "Doutorando em Ciência Política, Universidade de São Paulo",
     "role.2": "Cofundador e Diretor de Pesquisa, Akauã",
+    "link.lattes": "Currículo Lattes",
 
     "nav.about": "Sobre",
     "nav.research": "Pesquisa",
