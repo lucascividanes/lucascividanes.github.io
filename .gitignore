@@ -1,0 +1,5 @@
+# Private: CV has home address and phone
+CV*.pdf
+# Original full-size photo (resized copy lives in assets/img)
+mini-bio*.jpg
+.DS_Store
